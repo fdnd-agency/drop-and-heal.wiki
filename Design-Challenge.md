@@ -42,9 +42,9 @@ Emotionele afstemming: Designelementen die reageren op de emotionele toestanden 
 | Marcin	| [repository](https://github.com/MarsGotBars/the-web-is-for-everyone-interactive-functionality) 	| [live site](https://the-web-is-for-everyone-interactive-w2ue.onrender.com/) 
 | Jules	| [repository](https://github.com/julesbruins/the-web-is-for-everyone-interactive-functionality) 	| [live site](https://the-web-is-for-everyone-interactive-mmsf.onrender.com/) 
 | Luc	| [repository](https://github.com/DeBosOs/the-web-is-for-everyone-interactive-functionality) 	| [live site](https://the-web-is-for-everyone-interactive-s36s.onrender.com/) 
-| Yamen	| [repository](...) 	| [live site](...) 
-| Mikiyas	| [repository](...) 	| [live site](...) 
-| Recep	| [repository](...) 	| [live site](...) 
+| Yamen	| ~~[repository](...)~~ 	| ~~[live site](...)~~ 
+| Mikiyas	| ~~[repository](...)~~ 	| ~~[live site](...)~~ 
+| Recep	| ~~[repository](...)~~ 	| ~~[live site](...)~~ 
 
 
 
@@ -53,12 +53,12 @@ Emotionele afstemming: Designelementen die reageren op de emotionele toestanden 
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Marcin	| [repository](...) 	| [live site](...) 
-| Jules	| [repository](...) 	| [live site](...) 
-| Luc	| [repository](...) 	| [live site](...) 
-| Yamen	| [repository](...) 	| [live site](...) 
-| Mikiyas	| [repository](...) 	| [live site](...) 
-| Recep	| [repository](...) 	| [live site](...) 
+| Marcin | ~~[repository](...)~~ 	| ~~[live site](...)~~ 
+| Jules	| ~~[repository](...)~~ 	| ~~[live site](...)~~ 
+| Luc | ~~[repository](...)~~ 	| ~~[live site](...)~~ 
+| Yamen	| ~~[repository](...)~~ 	| ~~[live site](...)~~ 
+| Mikiyas | ~~[repository](...)~~ 	| ~~[live site](...)~~ 
+| Recep	| ~~[repository](...)~~ 	| ~~[live site](...)~~ 
 
 
 **Sprint 5: Fix The Flow** 
