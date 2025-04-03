@@ -35,16 +35,16 @@ Emotionele afstemming: Designelementen die reageren op de emotionele toestanden 
 
 ## Studentenwerk
 
-**Sprint 9: Interactive Functionality**  
+**Sprint 9: The Web is for Everyone**  
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
 | Marcin	| [repository](https://github.com/MarsGotBars/the-web-is-for-everyone-interactive-functionality) 	| [live site](https://the-web-is-for-everyone-interactive-w2ue.onrender.com/) 
 | Jules	| [repository](https://github.com/julesbruins/the-web-is-for-everyone-interactive-functionality) 	| [live site](https://the-web-is-for-everyone-interactive-mmsf.onrender.com/) 
 | Luc	| [repository](https://github.com/DeBosOs/the-web-is-for-everyone-interactive-functionality) 	| [live site](https://the-web-is-for-everyone-interactive-s36s.onrender.com/) 
-| Yamen	| ~~[repository](...)~~ 	| ~~[live site](...)~~ 
-| Mikiyas	| ~~[repository](...)~~ 	| ~~[live site](...)~~ 
-| Recep	| ~~[repository](...)~~ 	| ~~[live site](...)~~ 
+| Yamen	| [repository](https://github.com/yamenAl/the-web-is-for-everyone-interactive-functionality)	| [live site](https://the-web-is-for-everyone-interactive-rcej.onrender.com/1) 
+| Mikiyas	| [repository](https://github.com/Mikiyas-hs/the-web-is-for-everyone-interactive-functionality) 	| [live site](https://the-web-is-for-everyone-interactive-ew9n.onrender.com/) 
+| Recep	| [repository](https://github.com/Recss68/the-web-is-for-everyone-interactive-functionality) 	| [live site](https://the-web-is-for-everyone-interactive-875r.onrender.com/)
 
 
 
